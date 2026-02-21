@@ -1,0 +1,103 @@
+@{
+    ViewData["Title"] = "Home";
+    Layout = "_Layout";
+}
+
+<section id="home" class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to My Portfolio</h1>
+            <p class="hero-subtitle">Full-stack developer passionate about creating interactive web experiences</p>
+            <button class="btn btn-primary" onclick="scrollToSection('projects')">View My Work</button>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="projects">
+    <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="Web App">Web App</button>
+            <button class="filter-btn" data-filter="Dashboard">Dashboard</button>
+        </div>
+
+        <div class="projects-grid">
+            @if (ViewBag.Projects != null)
+            {
+                @foreach (var project in ViewBag.Projects)
+                {
+                    <div class="project-card" data-category="@project.Category">
+                        <div class="project-image">
+                            <img src="@project.ImageUrl" alt="@project.Title" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    @if (!string.IsNullOrEmpty(project.GithubLink))
+                                    {
+                                        <a href="@project.GithubLink" target="_blank" class="btn btn-small">GitHub</a>
+                                    }
+                                    @if (!string.IsNullOrEmpty(project.DemoLink))
+                                    {
+                                        <a href="@project.DemoLink" target="_blank" class="btn btn-small">Demo</a>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">@project.Title</h3>
+                            <p class="project-description">@project.Description</p>
+                            <div class="project-tech">
+                                @foreach (var tech in project.Technologies)
+                                {
+                                    <span class="tech-tag">@tech</span>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                }
+            }
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="skills">
+    <div class="container">
+        <h2 class="section-title">Skills & Expertise</h2>
+        
+        <div class="skills-grid">
+            @if (ViewBag.Skills != null)
+            {
+                @foreach (var skill in ViewBag.Skills)
+                {
+                    <div class="skill-card">
+                        <h3 class="skill-name">@skill.Name</h3>
+                        <div class="skill-category">@skill.Category</div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: @skill.Proficiency%"></div>
+                        </div>
+                        <div class="skill-percentage">@skill.Proficiency%</div>
+                    </div>
+                }
+            }
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <form class="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+                <input type="text" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+    </div>
+</section>
