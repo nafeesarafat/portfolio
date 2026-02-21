@@ -1,0 +1,242 @@
+2026-02-21 14:39:24.028 +06:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-02-21 14:39:24.859 +06:00 [DBG] The index {'UserId'} was not created on entity type 'IdentityUserRole<string>' as the properties are already covered by the index {'UserId', 'RoleId'}.
+2026-02-21 14:39:24.862 +06:00 [DBG] The index {'UserId'} was not created on entity type 'IdentityUserToken<string>' as the properties are already covered by the index {'UserId', 'LoginProvider', 'Name'}.
+2026-02-21 14:39:24.996 +06:00 [DBG] Entity Framework Core 10.0.3 initialized 'ApplicationDbContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:10.0.3' with options: None
+2026-02-21 14:39:25.324 +06:00 [INF] No migrations were found in assembly 'Demo'. A migration needs to be added before the database can be updated.
+2026-02-21 14:39:25.327 +06:00 [DBG] Creating DbConnection.
+2026-02-21 14:39:25.339 +06:00 [DBG] Created DbConnection. (10ms).
+2026-02-21 14:39:25.344 +06:00 [DBG] Migrating using database 'main' on server 'portfolio.db'.
+2026-02-21 14:39:25.349 +06:00 [DBG] Creating DbConnection.
+2026-02-21 14:39:25.352 +06:00 [DBG] Created DbConnection. (3ms).
+2026-02-21 14:39:25.356 +06:00 [DBG] Opening connection to database 'main' on server 'portfolio.db'.
+2026-02-21 14:39:25.365 +06:00 [DBG] An error occurred using the connection to database 'main' on server 'portfolio.db'.
+2026-02-21 14:39:25.369 +06:00 [DBG] Disposing connection to database 'main' on server 'portfolio.db'.
+2026-02-21 14:39:25.374 +06:00 [DBG] Disposed connection to database 'main' on server 'portfolio.db' (2ms).
+2026-02-21 14:39:25.376 +06:00 [DBG] Opening connection to database 'main' on server 'portfolio.db'.
+2026-02-21 14:39:25.386 +06:00 [DBG] Opened connection to database 'main' on server 'E:\Demo\portfolio.db'.
+2026-02-21 14:39:25.391 +06:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-02-21 14:39:25.396 +06:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (3ms).
+2026-02-21 14:39:25.398 +06:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (7ms).
+2026-02-21 14:39:25.407 +06:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+PRAGMA journal_mode = 'wal';
+2026-02-21 14:39:25.425 +06:00 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+PRAGMA journal_mode = 'wal';
+2026-02-21 14:39:25.428 +06:00 [DBG] Closing connection to database 'main' on server 'E:\Demo\portfolio.db'.
+2026-02-21 14:39:25.431 +06:00 [DBG] Closed connection to database 'main' on server 'portfolio.db' (2ms).
+2026-02-21 14:39:25.434 +06:00 [DBG] Opening connection to database 'main' on server 'portfolio.db'.
+2026-02-21 14:39:25.438 +06:00 [DBG] Opened connection to database 'main' on server 'E:\Demo\portfolio.db'.
+2026-02-21 14:39:25.441 +06:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2026-02-21 14:39:25.444 +06:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-02-21 14:39:25.445 +06:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2026-02-21 14:39:25.446 +06:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (1ms).
+2026-02-21 14:39:25.447 +06:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsLock' AND "type" = 'table';
+2026-02-21 14:39:25.454 +06:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsLock' AND "type" = 'table';
+2026-02-21 14:39:25.456 +06:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-02-21 14:39:25.457 +06:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2026-02-21 14:39:25.458 +06:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (1ms).
+2026-02-21 14:39:25.459 +06:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsLock" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK___EFMigrationsLock" PRIMARY KEY,
+    "Timestamp" TEXT NOT NULL
+);
+2026-02-21 14:39:25.462 +06:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsLock" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK___EFMigrationsLock" PRIMARY KEY,
+    "Timestamp" TEXT NOT NULL
+);
+2026-02-21 14:39:25.465 +06:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-02-21 14:39:25.467 +06:00 [DBG] Created DbCommand for 'ExecuteScalar' (2ms).
+2026-02-21 14:39:25.469 +06:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (4ms).
+2026-02-21 14:39:25.471 +06:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT OR IGNORE INTO "__EFMigrationsLock"("Id", "Timestamp") VALUES(1, '2026-02-21 08:39:25.4651257+00:00');
+SELECT changes();
+2026-02-21 14:39:25.474 +06:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT OR IGNORE INTO "__EFMigrationsLock"("Id", "Timestamp") VALUES(1, '2026-02-21 08:39:25.4651257+00:00');
+SELECT changes();
+2026-02-21 14:39:25.555 +06:00 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2026-02-21 14:39:25.559 +06:00 [DBG] Began transaction with isolation level 'Serializable'.
+2026-02-21 14:39:25.560 +06:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-02-21 14:39:25.561 +06:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2026-02-21 14:39:25.563 +06:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (2ms).
+2026-02-21 14:39:25.566 +06:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" TEXT NOT NULL CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY,
+    "ProductVersion" TEXT NOT NULL
+);
+2026-02-21 14:39:25.569 +06:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" TEXT NOT NULL CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY,
+    "ProductVersion" TEXT NOT NULL
+);
+2026-02-21 14:39:25.573 +06:00 [DBG] Committing transaction.
+2026-02-21 14:39:25.575 +06:00 [DBG] Committed transaction.
+2026-02-21 14:39:25.577 +06:00 [DBG] Disposing transaction.
+2026-02-21 14:39:25.579 +06:00 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2026-02-21 14:39:25.580 +06:00 [DBG] Began transaction with isolation level 'Serializable'.
+2026-02-21 14:39:25.583 +06:00 [DBG] Creating DbConnection.
+2026-02-21 14:39:25.584 +06:00 [DBG] Created DbConnection. (1ms).
+2026-02-21 14:39:25.586 +06:00 [DBG] Opening connection to database 'main' on server 'portfolio.db'.
+2026-02-21 14:39:25.590 +06:00 [DBG] Opened connection to database 'main' on server 'E:\Demo\portfolio.db'.
+2026-02-21 14:39:25.592 +06:00 [DBG] Disposing connection to database 'main' on server 'portfolio.db'.
+2026-02-21 14:39:25.593 +06:00 [DBG] Disposed connection to database 'main' on server 'portfolio.db' (1ms).
+2026-02-21 14:39:25.594 +06:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-02-21 14:39:25.595 +06:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2026-02-21 14:39:25.596 +06:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (1ms).
+2026-02-21 14:39:25.597 +06:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2026-02-21 14:39:25.600 +06:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2026-02-21 14:39:25.604 +06:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-21 14:39:25.605 +06:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-02-21 14:39:25.606 +06:00 [DBG] Initialized DbCommand for 'ExecuteReader' (1ms).
+2026-02-21 14:39:25.607 +06:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-02-21 14:39:25.608 +06:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-02-21 14:39:25.612 +06:00 [DBG] Closing data reader to 'main' on server 'E:\Demo\portfolio.db'.
+2026-02-21 14:39:25.614 +06:00 [DBG] A data reader for 'main' on server 'E:\Demo\portfolio.db' is being disposed after spending 2ms reading results.
+2026-02-21 14:39:25.619 +06:00 [INF] No migrations were applied. The database is already up to date.
+2026-02-21 14:39:25.621 +06:00 [DBG] Committing transaction.
+2026-02-21 14:39:25.621 +06:00 [DBG] Committed transaction.
+2026-02-21 14:39:25.622 +06:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-02-21 14:39:25.623 +06:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2026-02-21 14:39:25.624 +06:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (1ms).
+2026-02-21 14:39:25.624 +06:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "__EFMigrationsLock";
+2026-02-21 14:39:25.626 +06:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "__EFMigrationsLock";
+2026-02-21 14:39:25.628 +06:00 [DBG] Disposing transaction.
+2026-02-21 14:39:25.629 +06:00 [DBG] Closing connection to database 'main' on server 'E:\Demo\portfolio.db'.
+2026-02-21 14:39:25.630 +06:00 [DBG] Closed connection to database 'main' on server 'portfolio.db' (1ms).
+2026-02-21 14:39:25.632 +06:00 [DBG] 'ApplicationDbContext' disposed.
+2026-02-21 14:39:25.635 +06:00 [DBG] Disposing connection to database 'main' on server 'portfolio.db'.
+2026-02-21 14:39:25.637 +06:00 [DBG] Disposed connection to database 'main' on server 'portfolio.db' (1ms).
+2026-02-21 14:39:25.656 +06:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-02-21 14:39:25.670 +06:00 [DBG] Initializing Razor view compiler with compiled view: '/Views/Home/Index.cshtml'.
+2026-02-21 14:39:25.672 +06:00 [DBG] Initializing Razor view compiler with compiled view: '/Views/Shared/_Layout.cshtml'.
+2026-02-21 14:39:25.673 +06:00 [DBG] Initializing Razor view compiler with compiled view: '/Views/_ViewImports.cshtml'.
+2026-02-21 14:39:25.674 +06:00 [DBG] Initializing Razor view compiler with compiled view: '/Views/_ViewStart.cshtml'.
+2026-02-21 14:39:25.687 +06:00 [INF] User profile is available. Using 'C:\Users\nafis\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-02-21 14:39:25.725 +06:00 [DBG] Hosting starting
+2026-02-21 14:39:25.733 +06:00 [DBG] Reading data from file 'C:\Users\nafis\AppData\Local\ASP.NET\DataProtection-Keys\key-f986a8b9-09d1-44a7-bbee-5f102326ca35.xml'.
+2026-02-21 14:39:25.741 +06:00 [DBG] Found key {f986a8b9-09d1-44a7-bbee-5f102326ca35}.
+2026-02-21 14:39:25.748 +06:00 [DBG] Considering key {f986a8b9-09d1-44a7-bbee-5f102326ca35} with expiration date 2026-05-22 08:06:59Z as default key.
+2026-02-21 14:39:25.754 +06:00 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=10.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-02-21 14:39:25.757 +06:00 [DBG] Decrypting secret element using Windows DPAPI.
+2026-02-21 14:39:25.759 +06:00 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=10.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-02-21 14:39:25.760 +06:00 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-02-21 14:39:25.762 +06:00 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-02-21 14:39:25.765 +06:00 [DBG] Using key {f986a8b9-09d1-44a7-bbee-5f102326ca35} as the default key.
+2026-02-21 14:39:25.766 +06:00 [DBG] Key ring with default key {f986a8b9-09d1-44a7-bbee-5f102326ca35} was loaded during application startup.
+2026-02-21 14:39:25.784 +06:00 [DBG] Middleware configuration started with options: {AllowedHosts = *, AllowEmptyHosts = True, IncludeFailureMessage = True}
+2026-02-21 14:39:25.787 +06:00 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-02-21 14:39:25.799 +06:00 [INF] Now listening on: http://localhost:5238
+2026-02-21 14:39:25.801 +06:00 [DBG] Loaded hosting startup assembly Demo
+2026-02-21 14:39:25.804 +06:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-21 14:39:25.805 +06:00 [INF] Hosting environment: Development
+2026-02-21 14:39:25.806 +06:00 [INF] Content root path: E:\Demo
+2026-02-21 14:39:25.807 +06:00 [DBG] Hosting started
+2026-02-21 14:39:32.290 +06:00 [DBG] Connection id "0HNJH4IU2M5A0" accepted.
+2026-02-21 14:39:32.297 +06:00 [DBG] Connection id "0HNJH4IU2M5A1" accepted.
+2026-02-21 14:39:32.297 +06:00 [DBG] Connection id "0HNJH4IU2M5A0" started.
+2026-02-21 14:39:32.301 +06:00 [DBG] Connection id "0HNJH4IU2M5A1" started.
+2026-02-21 14:39:32.355 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5238/ - null null
+2026-02-21 14:39:32.364 +06:00 [WRN] Failed to determine the https port for redirect.
+2026-02-21 14:39:32.369 +06:00 [DBG] The request path / does not match a supported file type
+2026-02-21 14:39:32.400 +06:00 [DBG] 1 candidate(s) found for the request path '/'
+2026-02-21 14:39:32.402 +06:00 [DBG] Endpoint 'Demo.Controllers.HomeController.Index (Demo)' with route pattern '{controller=Home}/{action=Index}/{id?}' is valid for the request path '/'
+2026-02-21 14:39:32.405 +06:00 [DBG] Request matched endpoint 'Demo.Controllers.HomeController.Index (Demo)'
+2026-02-21 14:39:32.420 +06:00 [DBG] AuthenticationScheme: Identity.Application was not authenticated.
+2026-02-21 14:39:32.423 +06:00 [INF] Executing endpoint 'Demo.Controllers.HomeController.Index (Demo)'
+2026-02-21 14:39:32.434 +06:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Demo.Controllers.HomeController (Demo).
+2026-02-21 14:39:32.438 +06:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-21 14:39:32.440 +06:00 [DBG] Execution plan of resource filters (in the following order): ["Microsoft.AspNetCore.Mvc.ViewFeatures.Filters.SaveTempDataFilter"]
+2026-02-21 14:39:32.443 +06:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.Filters.ControllerActionFilter (Order: -2147483648)","Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)"]
+2026-02-21 14:39:32.448 +06:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-21 14:39:32.450 +06:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.ViewFeatures.Filters.SaveTempDataFilter"]
+2026-02-21 14:39:32.454 +06:00 [DBG] Executing controller factory for controller Demo.Controllers.HomeController (Demo)
+2026-02-21 14:39:32.457 +06:00 [DBG] Executed controller factory for controller Demo.Controllers.HomeController (Demo)
+2026-02-21 14:39:32.465 +06:00 [DBG] View lookup cache miss for view 'Index' in controller 'Home'.
+2026-02-21 14:39:32.469 +06:00 [INF] Executing ViewResult, running view Index.
+2026-02-21 14:39:32.473 +06:00 [DBG] The view path '/Views/Home/Index.cshtml' was found in 5.9174ms.
+2026-02-21 14:39:32.548 +06:00 [DBG] View lookup cache miss for view '_Layout' in controller 'Home'.
+2026-02-21 14:39:32.573 +06:00 [INF] Executed ViewResult - view Index executed in 109.1927ms.
+2026-02-21 14:39:32.581 +06:00 [INF] Executed action Demo.Controllers.HomeController.Index (Demo) in 128.3542ms
+2026-02-21 14:39:32.582 +06:00 [INF] Executed endpoint 'Demo.Controllers.HomeController.Index (Demo)'
+2026-02-21 14:39:32.585 +06:00 [DBG] Connection id "0HNJH4IU2M5A0" completed keep alive response.
+2026-02-21 14:39:32.587 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5238/ - 200 null text/html; charset=utf-8 234.7267ms
+2026-02-21 14:39:32.650 +06:00 [DBG] Connection id "0HNJH4IU2M5A2" accepted.
+2026-02-21 14:39:32.651 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5238/js/contact-form.js - null null
+2026-02-21 14:39:32.651 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5238/css/site.css - null null
+2026-02-21 14:39:32.653 +06:00 [DBG] Connection id "0HNJH4IU2M5A2" started.
+2026-02-21 14:39:32.659 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5238/js/site.js - null null
+2026-02-21 14:39:32.667 +06:00 [INF] The file /js/site.js was not modified
+2026-02-21 14:39:32.668 +06:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'E:\Demo\wwwroot\css\site.css'
+2026-02-21 14:39:32.669 +06:00 [INF] Sending file. Request path: '/js/contact-form.js'. Physical path: 'E:\Demo\wwwroot\js\contact-form.js'
+2026-02-21 14:39:32.670 +06:00 [DBG] Handled. Status code: 304 File: /js/site.js
+2026-02-21 14:39:32.672 +06:00 [DBG] Connection id "0HNJH4IU2M5A1" completed keep alive response.
+2026-02-21 14:39:32.674 +06:00 [DBG] Connection id "0HNJH4IU2M5A0" completed keep alive response.
+2026-02-21 14:39:32.678 +06:00 [DBG] Connection id "0HNJH4IU2M5A2" completed keep alive response.
+2026-02-21 14:39:32.680 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5238/css/site.css - 200 5402 text/css 28.2129ms
+2026-02-21 14:39:32.681 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5238/js/contact-form.js - 200 4023 text/javascript 29.8534ms
+2026-02-21 14:39:32.682 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5238/js/site.js - 304 null text/javascript 23.2675ms
+2026-02-21 14:39:33.730 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5238/favicon.ico - null null
+2026-02-21 14:39:33.733 +06:00 [DBG] The request path /favicon.ico does not match an existing file
+2026-02-21 14:39:33.734 +06:00 [DBG] No candidates found for the request path '/favicon.ico'
+2026-02-21 14:39:33.736 +06:00 [DBG] Request did not match any endpoints
+2026-02-21 14:39:33.738 +06:00 [DBG] AuthenticationScheme: Identity.Application was not authenticated.
+2026-02-21 14:39:33.740 +06:00 [DBG] Connection id "0HNJH4IU2M5A2" completed keep alive response.
+2026-02-21 14:39:33.743 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5238/favicon.ico - 404 0 null 13.3411ms
+2026-02-21 14:39:33.747 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5238/favicon.ico, Response status code: 404
+2026-02-21 14:40:35.306 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5238/ - null null
+2026-02-21 14:40:35.313 +06:00 [DBG] The request path / does not match a supported file type
+2026-02-21 14:40:35.315 +06:00 [DBG] 1 candidate(s) found for the request path '/'
+2026-02-21 14:40:35.318 +06:00 [DBG] Endpoint 'Demo.Controllers.HomeController.Index (Demo)' with route pattern '{controller=Home}/{action=Index}/{id?}' is valid for the request path '/'
+2026-02-21 14:40:35.323 +06:00 [DBG] Request matched endpoint 'Demo.Controllers.HomeController.Index (Demo)'
+2026-02-21 14:40:35.331 +06:00 [DBG] AuthenticationScheme: Identity.Application was not authenticated.
+2026-02-21 14:40:35.335 +06:00 [INF] Executing endpoint 'Demo.Controllers.HomeController.Index (Demo)'
+2026-02-21 14:40:35.340 +06:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Demo.Controllers.HomeController (Demo).
+2026-02-21 14:40:35.345 +06:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-21 14:40:35.346 +06:00 [DBG] Execution plan of resource filters (in the following order): ["Microsoft.AspNetCore.Mvc.ViewFeatures.Filters.SaveTempDataFilter"]
+2026-02-21 14:40:35.348 +06:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.Filters.ControllerActionFilter (Order: -2147483648)","Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)"]
+2026-02-21 14:40:35.353 +06:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-21 14:40:35.356 +06:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.ViewFeatures.Filters.SaveTempDataFilter"]
+2026-02-21 14:40:35.358 +06:00 [DBG] Executing controller factory for controller Demo.Controllers.HomeController (Demo)
+2026-02-21 14:40:35.360 +06:00 [DBG] Executed controller factory for controller Demo.Controllers.HomeController (Demo)
+2026-02-21 14:40:35.363 +06:00 [DBG] View lookup cache hit for view 'Index' in controller 'Home'.
+2026-02-21 14:40:35.366 +06:00 [INF] Executing ViewResult, running view Index.
+2026-02-21 14:40:35.375 +06:00 [DBG] The view path '/Views/Home/Index.cshtml' was found in 6.1324ms.
+2026-02-21 14:40:35.378 +06:00 [DBG] View lookup cache hit for view '_Layout' in controller 'Home'.
+2026-02-21 14:40:35.382 +06:00 [INF] Executed ViewResult - view Index executed in 19.9041ms.
+2026-02-21 14:40:35.385 +06:00 [INF] Executed action Demo.Controllers.HomeController.Index (Demo) in 26.4233ms
+2026-02-21 14:40:35.387 +06:00 [INF] Executed endpoint 'Demo.Controllers.HomeController.Index (Demo)'
+2026-02-21 14:40:35.389 +06:00 [DBG] Connection id "0HNJH4IU2M5A2" completed keep alive response.
+2026-02-21 14:40:35.392 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5238/ - 200 null text/html; charset=utf-8 85.3404ms
+2026-02-21 14:40:35.410 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5238/css/site.css - null null
+2026-02-21 14:40:35.413 +06:00 [INF] The file /css/site.css was not modified
+2026-02-21 14:40:35.414 +06:00 [DBG] Handled. Status code: 304 File: /css/site.css
+2026-02-21 14:40:35.415 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5238/js/contact-form.js - null null
+2026-02-21 14:40:35.418 +06:00 [DBG] Connection id "0HNJH4IU2M5A2" completed keep alive response.
+2026-02-21 14:40:35.423 +06:00 [INF] The file /js/contact-form.js was not modified
+2026-02-21 14:40:35.424 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5238/css/site.css - 304 null text/css 13.5223ms
+2026-02-21 14:40:35.425 +06:00 [DBG] Handled. Status code: 304 File: /js/contact-form.js
+2026-02-21 14:40:35.430 +06:00 [DBG] Connection id "0HNJH4IU2M5A1" completed keep alive response.
+2026-02-21 14:40:35.431 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5238/js/contact-form.js - 304 null text/javascript 16.5886ms
+2026-02-21 14:41:43.891 +06:00 [DBG] Connection id "0HNJH4IU2M5A0" disconnecting.
+2026-02-21 14:41:43.896 +06:00 [DBG] Connection id "0HNJH4IU2M5A0" stopped.
+2026-02-21 14:41:43.905 +06:00 [DBG] Connection id "0HNJH4IU2M5A0" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-21 14:42:09.463 +06:00 [INF] Application is shutting down...
+2026-02-21 14:42:09.465 +06:00 [DBG] Hosting stopping
+2026-02-21 14:42:09.475 +06:00 [DBG] Connection id "0HNJH4IU2M5A2" disconnecting.
+2026-02-21 14:42:09.478 +06:00 [DBG] Connection id "0HNJH4IU2M5A2" stopped.
+2026-02-21 14:42:09.476 +06:00 [DBG] Connection id "0HNJH4IU2M5A1" disconnecting.
+2026-02-21 14:42:09.480 +06:00 [DBG] Connection id "0HNJH4IU2M5A2" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-21 14:42:09.481 +06:00 [DBG] Connection id "0HNJH4IU2M5A1" stopped.
+2026-02-21 14:42:09.483 +06:00 [DBG] Connection id "0HNJH4IU2M5A1" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-21 14:42:09.488 +06:00 [DBG] Hosting stopped

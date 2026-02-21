@@ -1,56 +1,76 @@
 @{
-    ViewData["Title"] = "Home";
+    ViewData["Title"] = "Nafis Arafat - Professional Portfolio";
     Layout = "_Layout";
 }
 
-<section id="home" class="hero">
-    <div class="container">
-        <div class="hero-content">
-            <h1 class="hero-title">Welcome to My Portfolio</h1>
-            <p class="hero-subtitle">Full-stack developer passionate about creating interactive web experiences</p>
-            <button class="btn btn-primary" onclick="scrollToSection('projects')">View My Work</button>
-        </div>
+@section Scripts {
+    <script src="~/js/contact-form.js"></script>
+}
+
+<!-- Hero Section -->
+<section id="home" class="hero bg-gradient text-white py-5">
+    <div class="container text-center">
+        <h1 class="display-4 fw-bold mb-4">Nafis Arafat</h1>
+        <p class="lead mb-4">Full-Stack Developer | ASP.NET Core Specialist | Problem Solver</p>
+        <p class="fs-5 mb-4">Passionate about creating interactive web experiences and scalable solutions</p>
+        <button class="btn btn-lg btn-light" onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">
+            <i class="fas fa-arrow-down"></i> View My Work
+        </button>
     </div>
 </section>
 
-<section id="projects" class="projects">
+<!-- Featured Projects Section -->
+<section id="projects" class="py-5">
     <div class="container">
-        <h2 class="section-title">Featured Projects</h2>
-        
-        <div class="filter-buttons">
-            <button class="filter-btn active" data-filter="all">All</button>
-            <button class="filter-btn" data-filter="Web App">Web App</button>
-            <button class="filter-btn" data-filter="Dashboard">Dashboard</button>
+        <div class="row mb-5">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="display-5 fw-bold mb-3">Featured Projects</h2>
+                <p class="lead text-muted">Showcasing my best work in web development and software engineering</p>
+            </div>
         </div>
 
-        <div class="projects-grid">
+        <!-- Filter Buttons -->
+        <div class="row mb-4">
+            <div class="col-12 text-center">
+                <div class="btn-group" role="group">
+                    <button type="button" class="btn btn-outline-primary filter-btn active" data-filter="all">All</button>
+                    <button type="button" class="btn btn-outline-primary filter-btn" data-filter="Web App">Web Apps</button>
+                    <button type="button" class="btn btn-outline-primary filter-btn" data-filter="Dashboard">Dashboards</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="row g-4 projects-grid">
             @if (ViewBag.Projects != null)
             {
                 @foreach (var project in ViewBag.Projects)
                 {
-                    <div class="project-card" data-category="@project.Category">
-                        <div class="project-image">
-                            <img src="@project.ImageUrl" alt="@project.Title" loading="lazy">
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    @if (!string.IsNullOrEmpty(project.GithubLink))
+                    <div class="col-md-6 col-lg-4 project-card" data-category="@project.Category">
+                        <div class="card h-100 shadow-sm project-item">
+                            <img src="@project.ImageUrl" alt="@project.Title" class="card-img-top" loading="lazy" style="height: 200px; object-fit: cover;">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold">@project.Title</h5>
+                                <p class="card-text text-muted">@project.Description</p>
+                                <div class="mb-3">
+                                    @foreach (var tech in project.Technologies)
                                     {
-                                        <a href="@project.GithubLink" target="_blank" class="btn btn-small">GitHub</a>
-                                    }
-                                    @if (!string.IsNullOrEmpty(project.DemoLink))
-                                    {
-                                        <a href="@project.DemoLink" target="_blank" class="btn btn-small">Demo</a>
+                                        <span class="badge bg-primary me-1 mb-1">@tech</span>
                                     }
                                 </div>
                             </div>
-                        </div>
-                        <div class="project-content">
-                            <h3 class="project-title">@project.Title</h3>
-                            <p class="project-description">@project.Description</p>
-                            <div class="project-tech">
-                                @foreach (var tech in project.Technologies)
+                            <div class="card-footer bg-white border-top">
+                                @if (!string.IsNullOrEmpty(project.GithubLink))
                                 {
-                                    <span class="tech-tag">@tech</span>
+                                    <a href="@project.GithubLink" target="_blank" class="btn btn-sm btn-outline-primary me-2">
+                                        <i class="fab fa-github"></i> GitHub
+                                    </a>
+                                }
+                                @if (!string.IsNullOrEmpty(project.DemoLink))
+                                {
+                                    <a href="@project.DemoLink" target="_blank" class="btn btn-sm btn-primary">
+                                        <i class="fas fa-external-link-alt"></i> Demo
+                                    </a>
                                 }
                             </div>
                         </div>
@@ -61,22 +81,35 @@
     </div>
 </section>
 
-<section id="skills" class="skills">
+<!-- Skills Section -->
+<section id="skills" class="py-5 bg-light">
     <div class="container">
-        <h2 class="section-title">Skills & Expertise</h2>
-        
-        <div class="skills-grid">
+        <div class="row mb-5">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="display-5 fw-bold mb-3">Skills & Expertise</h2>
+                <p class="lead text-muted">Technical skills and proficiency levels</p>
+            </div>
+        </div>
+
+        <div class="row g-4">
             @if (ViewBag.Skills != null)
             {
                 @foreach (var skill in ViewBag.Skills)
                 {
-                    <div class="skill-card">
-                        <h3 class="skill-name">@skill.Name</h3>
-                        <div class="skill-category">@skill.Category</div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: @skill.Proficiency%"></div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold">@skill.Name</h5>
+                                <p class="card-text text-muted">@skill.Category</p>
+                                <div class="progress">
+                                    <div class="progress-bar bg-success" role="progressbar" 
+                                         style="width: @skill.Proficiency%" 
+                                         aria-valuenow="@skill.Proficiency" aria-valuemin="0" aria-valuemax="100">
+                                        @skill.Proficiency%
+                                    </div>
+                                </div>
+                            </div>
                         </div>
-                        <div class="skill-percentage">@skill.Proficiency%</div>
                     </div>
                 }
             }
@@ -84,20 +117,46 @@
     </div>
 </section>
 
-<section id="contact" class="contact">
+<!-- Contact Section -->
+<section id="contact" class="py-5">
     <div class="container">
-        <h2 class="section-title">Get In Touch</h2>
-        <form class="contact-form" onsubmit="handleFormSubmit(event)">
-            <div class="form-group">
-                <input type="text" placeholder="Your Name" required>
+        <div class="row mb-5">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="display-5 fw-bold mb-3">Get In Touch</h2>
+                <p class="lead text-muted">Have a project in mind? Let's work together!</p>
             </div>
-            <div class="form-group">
-                <input type="email" placeholder="Your Email" required>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-6 mx-auto">
+                <form id="contactForm" class="needs-validation">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="name" name="name" required>
+                        <div class="invalid-feedback">Please provide your name.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" name="email" required>
+                        <div class="invalid-feedback">Please provide a valid email.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="subject" class="form-label">Subject</label>
+                        <input type="text" class="form-control" id="subject" name="subject" required>
+                        <div class="invalid-feedback">Please provide a subject.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                        <div class="invalid-feedback">Please provide a message.</div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg w-100" id="submitBtn">
+                        <span id="btnText">Send Message</span>
+                        <span id="btnSpinner" class="spinner-border spinner-border-sm ms-2" role="status" aria-hidden="true" style="display: none;"></span>
+                    </button>
+                </form>
+                <div id="formMessage" class="mt-3"></div>
             </div>
-            <div class="form-group">
-                <textarea placeholder="Your Message" rows="5" required></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary">Send Message</button>
-        </form>
+        </div>
     </div>
 </section>
